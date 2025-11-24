@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glass Calculator</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="tailwind.js"></script>
+  <style>
+    .glass {
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+    .btn {
+      transition: all 0.2s;
+    }
+    .btn:hover {
+      transform: scale(1.05);
+      background-color: rgba(255, 255, 255, 0.3);
+    }
+  </style>
+</head>
+<body class="flex items-center justify-center min-h-screen bg-gradient-to-r from-purple-400 to-blue-500">
+
+  <div class="glass p-6 rounded-2xl shadow-lg w-80">
+    <input type="text" id="display" class="w-full mb-4 p-3 text-right text-2xl rounded-lg border-none bg-transparent text-white" disabled />
+
+    <div class="grid grid-cols-4 gap-3">
+      <button class="btn p-4 rounded-lg text-white" data-value="7">7</button>
+      <button class="btn p-4 rounded-lg text-white" data-value="8">8</button>
+      <button class="btn p-4 rounded-lg text-white" data-value="9">9</button>
+      <button class="btn p-4 rounded-lg text-white bg-orange-400" data-value="/">/</button>
+
+      <button class="btn p-4 rounded-lg text-white" data-value="4">4</button>
+      <button class="btn p-4 rounded-lg text-white" data-value="5">5</button>
+      <button class="btn p-4 rounded-lg text-white" data-value="6">6</button>
+      <button class="btn p-4 rounded-lg text-white bg-orange-400" data-value="*">*</button>
+
+      <button class="btn p-4 rounded-lg text-white" data-value="1">1</button>
+      <button class="btn p-4 rounded-lg text-white" data-value="2">2</button>
+      <button class="btn p-4 rounded-lg text-white" data-value="3">3</button>
+      <button class="btn p-4 rounded-lg text-white bg-orange-400" data-value="-">-</button>
+
+      <button class="btn p-4 rounded-lg text-white" data-value="0">0</button>
+      <button class="btn p-4 rounded-lg text-white" data-value=".">.</button>
+      <button id="clear" class="btn p-4 rounded-lg text-white bg-red-400">C</button>
+      <button class="btn p-4 rounded-lg text-white bg-orange-400" data-value="+">+</button>
+
+      <button id="equals" class="col-span-4 btn p-4 rounded-lg bg-green-500 text-white">=</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+
+
+</body>
+</html>
